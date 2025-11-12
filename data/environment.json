@@ -1,0 +1,11 @@
+{
+  "title": "구현 환경",
+  "stack": [
+    { "category": "언어", "name": "JavaScript" },
+    { "category": "프레임워크", "name": "React (Frontend), node.js (Backend)" },
+    { "category": "배포 환경", "name": "AWS EC2" },
+    { "category": "데이터베이스", "name": "MySQL, mongoDB" },
+    { "category": "실행 환경 관리", "name": "node.js" },
+    { "category": "버전 관리", "name": "Git, GitHub" }
+  ]
+}

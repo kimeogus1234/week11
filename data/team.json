@@ -1,0 +1,18 @@
+{
+  "title": "팀 구성 및 역할",
+  "guqdjq": "git, github",
+  "roles": [
+    {
+      "member": "김대현",
+      "role": "팀장 / 총괄, frontend개발"
+    },
+    {
+      "member": "배준혁",
+      "role": "팀원 / backend개발"
+    },
+    {
+      "member": "이승재",
+      "role": "팀원 / view페이지, API연동"
+    }
+  ]
+}

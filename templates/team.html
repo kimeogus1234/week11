@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.title }} - 노벨하이</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        a { color: blue; }
+        .role { border-left: 4px solid #007bff; padding-left: 15px; margin-bottom: 20px; }
+        h3 { margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+    <a href="/">[메인으로 돌아가기]</a>
+
+    <h1>{{ data.title }}</h1>
+
+    <h2>협업 방식</h2>
+    <p>{{ data.guqdjq }}</p>
+
+    <hr>
+    
+    <h2>팀원별 역할</h2>
+    {% for role in data.roles %}
+        <div class="role">
+            <h3>{{ role.member }} ({{ role.role }})</h3>
+        </div>
+    {% endfor %}
+</body>
+</html>

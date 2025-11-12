@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.title }} - 노벨하이</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        a { color: blue; }
+        ul { list-style-type: none; padding-left: 0; }
+        li { border: 1px solid #ddd; padding: 10px 15px; margin-bottom: 10px; }
+        h3 { margin-top: 0; }
+    </style>
+</head>
+<body>
+    <a href="/">[메인으로 돌아가기]</a>
+
+    <h1>{{ data.title }}</h1>
+    
+    <ul>
+        {% for feature in data.features %}
+            <li>
+                <h3>{{ feature.name }}</h3>
+                <p>{{ feature.description }}</p>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

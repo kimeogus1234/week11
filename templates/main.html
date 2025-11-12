@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.project_title }} - 메인</title>
+</head>
+<body>
+    <h1>{{ data.project_title }}</h1>
+    <p><strong>팀명:</strong> {{ data.team_name }}</p>
+    <p><strong></strong> {{ " ".join(data.members) }}</p>
+    <hr>
+    <nav>
+        {% for item in data.navigation %}
+            <a href="{{ item.path }}">{{ item.name }}</a>
+        {% endfor %}
+    </nav>
+    <hr>
+
+    <div class="container">
+        <h2>환영합니다!</h2>
+        <p>'노벨하이' 캡스톤 프로젝트 소개 페이지입니다. 상단 메뉴를 통해 각 항목을 확인하세요.</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "project_title": "NovelHigh: 차세대 웹소설 플랫폼",
+  "team_name": "노벨하이",
+  "members": ["팀장: 김대현", "팀원: 배준혁, ", "이승재"],
+  "navigation": [
+    { "name": "작품 주제", "path": "/subject" },
+    { "name": "실용적 근거", "path": "/rationale" },
+    { "name": "핵심 기능", "path": "/features" },
+    { "name": "구현 환경", "path": "/environment" },
+    { "name": "팀 구성 및 역할", "path": "/team" }
+  ]
+}

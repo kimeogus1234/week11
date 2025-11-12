@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.title }} - 노벨하이</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        a { color: blue; }
+        .content { margin-top: 20px; }
+        h2 { border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+    </style>
+</head>
+<body>
+    <a href="/">[메인으로 돌아가기]</a>
+
+    <h1>{{ data.title }}</h1>
+    
+    <div class="content">
+        <h2>문제 인식</h2>
+        <p>{{ data.problem_awareness }}</p>
+
+        <h2>사회적 필요성</h2>
+        <p>{{ data.social_need }}</p>
+
+        <h2>기술적 필요성</h2>
+        <p>{{ data.technical_need }}</p>
+
+        <h2>실용적 가치</h2>
+        <p>{{ data.practical_value }}</p>
+    </div>
+</body>
+</html>
